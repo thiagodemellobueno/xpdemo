@@ -32,7 +32,7 @@ $card-border-radius: 0.75rem;
 
   .tilter {
     position: relative;
-    transform: translate3d(-50%, -50%, 2%);
+    transform-style: preserve-3d;
     border-radius: $card-border-radius;
   }
 
@@ -73,7 +73,8 @@ $card-border-radius: 0.75rem;
     }
 
     .card__back {
-      transform: rotate3d( 0, 1, 0, 0.5turn);
+      transform: rotateY(180deg) translateZ(0.25px);
+      backface-visibility: hidden;
     }
 
     .card__type {
@@ -111,7 +112,7 @@ $card-border-radius: 0.75rem;
 
   .card__element {
     .card__front {
-      transform: translateZ(2px);
+      transform: translateZ(0.25px);
       backface-visibility: hidden;
     }
     &.flipped {
