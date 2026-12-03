@@ -26,7 +26,7 @@ $card-border-radius: 0.75rem;
   .card__element svg,
   .card__element img {
     @include fill-parent.fill-parent;
-    aspect-ratio: 5/7;
+    aspect-ratio: 263 / 413;
     border-radius: $card-border-radius;
   }
 
@@ -116,9 +116,6 @@ $card-border-radius: 0.75rem;
     }
     &.flipped {
       transform: rotate3d( 0, 1, 0, 180deg);
-      .card__back {
-        // transform: translateZ(3px)
-      }
     }
   }
 }

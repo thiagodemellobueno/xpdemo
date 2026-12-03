@@ -3,7 +3,7 @@ import React, { Fragment, useState, useRef, useEffect} from 'react'
 import CardFrame from '../../svg/card-frame.svg';
 import CardFrameBack from '../../svg/card-frame-back.svg';
 import ConditionalTilter from '../ConditionalTilter/ConditionalTilter';
-import cardBack from '../../img/cardback-with-frame.png';
+import cardBack from '../../img/cardback-with-frame.webp';
 
 import "./_card.scss";
 
@@ -16,13 +16,19 @@ const Card = ({ flippedByDefault, flipOnDelay, flipDelay, hasTiltEffect, id, img
     setOrientation(isFlipped? false : true)
   };
 
-  const timerRef = useRef(null)
+  const imageLoaded = useRef(false);
+  const delayElapsed = useRef(false);
+  const initialOrientation = useRef(isFlipped);
+
   useEffect(() => {
     if (flipOnDelay == true) {
-      timerRef.current = setTimeout( ()=> {
-        flipCard(name)
-        return () => clearTimeout(timerRef.current)
+      const timer = setTimeout( ()=> {
+        delayElapsed.current = true;
+        if (imageLoaded.current) {
+          setOrientation(!initialOrientation.current);
+        }
       }, flipDelay);
+      return () => clearTimeout(timer);
     }
   },[])
 
@@ -40,8 +46,16 @@ const Card = ({ flippedByDefault, flipOnDelay, flipDelay, hasTiltEffect, id, img
             condition={ tilt }
           >
             <CardFrame />
-
-            <img src={ `img/${id}.jpeg` } />
+            <img
+              src={ `https://picsum.photos/526/826?grayscale&${id}` }
+              onLoad={ () => {
+                imageLoaded.current = true;
+                if (delayElapsed.current) {
+                  setOrientation(!initialOrientation.current);
+                }
+              }}
+              onError={ () => console.error(`Failed to load image for card ${id}`) }
+            />
           </ConditionalTilter>
         </div>
         <div className="card__back" aria-hidden>

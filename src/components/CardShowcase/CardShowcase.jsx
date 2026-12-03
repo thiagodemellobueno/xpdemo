@@ -4,10 +4,11 @@ import './_card-showcase.scss';
 import cardData from '../../data/card-data';
 
 function CardShowcase () {
-  const images = require.context('../../../public/lions', true);
-  const cards = cardData.cards.map(({ id, name, rarity, type }) =>
+  const cards = cardData.cards.map(({ id, name, rarity, type }, i) =>
     <Card
-      flipOnDelay={ false }
+      flipOnDelay={ true }
+      flipDelay={500 * i}
+      isFlipped={ true }
       hasTiltEffect={ true }
       key={ id }
       id={ id }

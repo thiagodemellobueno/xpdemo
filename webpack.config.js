@@ -1,14 +1,13 @@
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 
-module.exports = {
+module.exports = (env, argv) => ({
   mode: 'development',
   entry: './src/index.jsx',
-  devtool: 'inline-source-map',
+  devtool: argv.mode === 'production' ? false : 'inline-source-map',
   output: {
     path: path.join(__dirname, '/dist'),
     filename: 'bundle.js'},
-    devtool: 'inline-source-map',
     devServer: {
       static: './dist'
     },
@@ -35,7 +34,7 @@ module.exports = {
           use: ['@svgr/webpack'],
         },
         {
-          test: /\.(png|jpe?g|gif)$/i,
+          test: /\.(png|jpe?g|gif|webp)$/i,
           use: [
             {
               loader: 'file-loader',
@@ -62,4 +61,4 @@ module.exports = {
         template: './index.html'
       })
     ]
-  }
+  })

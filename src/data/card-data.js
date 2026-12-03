@@ -1,76 +1,76 @@
 const cardData = {
   "cards": [
     {
-      "name": "Lion 001",
-      "id": "lion-001",
+      "name": "Card 001",
+      "id": "Card-001",
       "rarity": "ltd",
-      "type": "Billionaires"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 002",
-      "id": "lion-002",
+      "name": "Card 002",
+      "id": "Card-002",
       "rarity": "uncommon",
-      "type": "Millionaires"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 003",
-      "id": "lion-003",
+      "name": "Card 003",
+      "id": "Card-003",
       "rarity": "rare",
-      "type": "Celebrity"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 004",
-      "id": "lion-004",
+      "name": "Card 004",
+      "id": "Card-004",
       "rarity": "common",
-      "type": "Billionaires"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 005",
-      "id": "lion-005",
+      "name": "Card 005",
+      "id": "Card-005",
       "rarity": "uncommon",
-      "type": "Billionaires"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 006",
-      "id": "lion-006",
+      "name": "Card 006",
+      "id": "Card-006",
       "rarity": "ltd",
-      "type": "Any String"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 007",
-      "id": "lion-007",
+      "name": "Card 007",
+      "id": "Card-007",
       "rarity": "rare",
-      "type": "Yadda Yadda"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 008",
-      "id": "lion-008",
+      "name": "Card 008",
+      "id": "Card-008",
       "rarity": "uncommon",
-      "type": "Yadda Yadda"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 009",
-      "id": "lion-009",
+      "name": "Card 009",
+      "id": "Card-009",
       "rarity": "ltd",
-      "type": "Yadda Yadda"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 010",
-      "id": "lion-010",
+      "name": "Card 010",
+      "id": "Card-010",
       "rarity": "rare",
-      "type": "Yadda Yadda"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 011",
-      "id": "lion-011",
+      "name": "Card 011",
+      "id": "Card-011",
       "rarity": "rare",
-      "type": "Yadda Yadda"
+      "type": "HUGE WITCH"
     },
     {
-      "name": "Lion 012",
-      "id": "lion-012",
+      "name": "Card 012",
+      "id": "Card-012",
       "rarity": "rare",
-      "type": "Yadda Yadda"
+      "type": "HUGE WITCH"
     }
   ]
 }
